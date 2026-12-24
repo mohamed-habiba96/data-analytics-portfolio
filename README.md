@@ -30,6 +30,10 @@ Junior data analyst in Alexandria, Egypt. I work in Power BI, SQL, Power Query a
 
 **What the dashboard answers.** An executive view of attrition that can be filtered by department, job role and performance tier, so the reader can see which groups lose people fastest.
 
+![Employee Attrition Dashboard](images/attrition-dashboard.jpg)
+
+*The published dashboard: headcount and attrition KPIs, primary attrition reasons, employees by regional branch, and attrition and salary by department. Figures come from a public HR analytics dataset, not real company data.*
+
 ## Tools used
 
 - **Power BI** - data model, DAX measures, slicers, drill-through
@@ -41,3 +45,4 @@ Junior data analyst in Alexandria, Egypt. I work in Power BI, SQL, Power Query a
 
 Mohamed Amin Habiba
 [linkedin.com/in/mohamedhabiba1996](https://linkedin.com/in/mohamedhabiba1996)
+
