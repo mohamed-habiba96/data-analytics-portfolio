@@ -1,6 +1,6 @@
 # Data Analytics Portfolio - Mohamed Habiba
 
-Junior data analyst in Alexandria, Egypt. I work in Power BI, SQL, Power Query and Excel, and this repository holds the two projects I have built end to end.
+Junior data analyst in Alexandria, Egypt. I work in Power BI, SQL, Power Query and Excel, and this repository describes the two projects I have built end to end.
 
 ## Projects
 
@@ -33,6 +33,8 @@ Junior data analyst in Alexandria, Egypt. I work in Power BI, SQL, Power Query a
 ![Employee Attrition Dashboard](images/attrition-dashboard.jpg)
 
 *The published dashboard: headcount and attrition KPIs, primary attrition reasons, employees by regional branch, and attrition and salary by department. Figures come from a public HR analytics dataset, not real company data.*
+
+**Also public:** [adidas-us-sales-analysis](https://github.com/mohamed-habiba96/adidas-us-sales-analysis) - a Jupyter notebook with the analysis code in it, working through a public Adidas US sales dataset in pandas and matplotlib.
 
 ## Tools used
 
